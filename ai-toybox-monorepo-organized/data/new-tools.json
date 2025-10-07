@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Perplexity",
+    "category": "Research",
+    "tags": [
+      "chat",
+      "search"
+    ],
+    "url": "https://perplexity.ai"
+  },
+  {
+    "name": "Runway",
+    "category": "Video",
+    "tags": [
+      "edit",
+      "ai"
+    ],
+    "url": "https://runwayml.com"
+  },
+  {
+    "name": "Gamma",
+    "category": "Slides",
+    "tags": [
+      "deck",
+      "presentations"
+    ],
+    "url": "https://gamma.app"
+  }
+]

@@ -1,0 +1,26 @@
+
+services:
+  - type: web
+    name: ai-toybox-backend
+    env: node
+    rootDir: backend
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: DATABASE_FILE
+        value: /var/data/toybox.db
+      - key: JWT_SECRET
+        value: supersecretkey123
+      - key: EMAIL_FROM
+        value: wordslayer238@gmail.com
+      - key: FRONTEND_URL
+        value: https://umangs-ai-toybox.netlify.app
+      - key: GITHUB_RAW_NEWTOOLS_URL
+        value: https://raw.githubusercontent.com/umangdw/ai-tools-toybox/main/data/new-tools.json
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1

@@ -1,0 +1,5 @@
+[build]
+  publish = "dashboard"
+  command = ""
+
+# Add headers or redirects here if needed later
